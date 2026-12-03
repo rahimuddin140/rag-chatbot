@@ -1,0 +1,19 @@
+# LangChain core and integrations
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+
+# Chat interface and document loaders
+streamlit
+pypdf
+pandas
+openpyxl
+
+# Environment variable management
+python-dotenv
+pypdf
+pandas
+openpyxl
+python-dotenv
